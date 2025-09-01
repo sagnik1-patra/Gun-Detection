@@ -1,0 +1,34 @@
+data:
+  archive_dir: C:\Users\sagni\Downloads\Gun Detection\archive
+  class_dirs:
+  - MP5
+  - Zastava M92
+  - M4
+  - MG-42
+  - M249
+  - IMI Desert Eagle
+  - M16
+  - AK-12
+  - AK-47
+  sample_rate: 16000
+  segment_seconds: 3.0
+features:
+  n_mels: 64
+  n_fft: 1024
+  hop_length: 256
+  fmin: 20
+  fmax: 7600
+models:
+  keras_cnn_h5: gun_audio_cnn.h5
+  sklearn_pkl: gun_audio_baseline.pkl
+training:
+  test_size: 0.2
+  batch_size: 32
+  epochs_max: 30
+  early_stopping_patience: 5
+  random_state: 42
+artifacts:
+  metrics_json: gun_audio_metrics.json
+  labels_json: label_mapping.json
+  history_csv: history.csv
+  sample_predictions_csv: sample_predictions.csv

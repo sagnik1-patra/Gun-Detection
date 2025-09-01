@@ -1,0 +1,26 @@
+{
+  "dataset": {
+    "n_files": 1702,
+    "classes": [
+      "AK-12",
+      "AK-47",
+      "IMI Desert Eagle",
+      "M16",
+      "M249",
+      "M4",
+      "MG-42",
+      "MP5",
+      "Zastava M92"
+    ]
+  },
+  "sklearn": {
+    "accuracy": 0.7917888563049853,
+    "f1_weighted": 0.791728752349987,
+    "top3_accuracy": 0.9941348973607038
+  },
+  "keras": {
+    "accuracy": 0.8357771039009094,
+    "top3_accuracy": 0.9941349029541016,
+    "epochs_trained": 21
+  }
+}
